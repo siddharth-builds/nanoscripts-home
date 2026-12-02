@@ -64,8 +64,7 @@ import Layout from '../layouts/Layout.astro';
 								<path d="M4.5 10h11m-4.5-4.5L15.5 10 11 14.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
 							</svg>
 						</a>
-						<span class="hero-helper"><span data-i18n="hero.helper">No obligation. Delivered in 48 hours. Or email your app URL directly to </span><a class="email-fallback" href="mailto:hello@nanoscripts.io" data-i18n="contact.email">hello@nanoscripts.io</a></span>
-						<span class="hero-note" data-i18n="hero.note">A clear 3-workflow test plan for your live or staging app within 48 hours.</span>
+						<span class="hero-helper"><span data-i18n="hero.helper">No obligation. Get a 3-workflow test plan for your live or staging app in 48 hours—or email your URL directly to </span><a class="email-fallback" href="mailto:hello@nanoscripts.io" data-i18n="contact.email">hello@nanoscripts.io</a></span>
 					</div>
 					<div class="hero-meta" aria-label="Tools used">
 						<span>Playwright</span><span class="meta-separator"></span><span>Docker</span><span class="meta-separator"></span><span>GitHub Actions</span>
@@ -154,7 +153,7 @@ import Layout from '../layouts/Layout.astro';
 					<article class="step-card">
 						<div class="step-top"><span class="step-number">01</span><span class="step-icon audit-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><circle cx="10.8" cy="10.8" r="6.8" stroke="currentColor" stroke-width="1.6" /><path d="m16 16 4.5 4.5M8 11l1.8 1.8 3.8-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" /></svg></span></div>
 						<h3 data-i18n="process.stepOneTitle">Visual Audit</h3>
-						<p data-i18n="process.stepOneBody">We review your staging environment and identify testable workflows.</p>
+						<p data-i18n="process.stepOneBody">We review your live or staging app and identify testable workflows.</p>
 					</article>
 					<article class="step-card">
 						<div class="step-top"><span class="step-number">02</span><span class="step-icon code-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="m8 7-5 5 5 5m8-10 5 5-5 5m-2-13-4 16" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" /></svg></span></div>
@@ -184,16 +183,16 @@ import Layout from '../layouts/Layout.astro';
 							<span class="plan-mark" aria-hidden="true">N.</span>
 						</div>
 						<h3 data-i18n="pricing.checkupTitle">Nano CheckUp (Asset Handoff)</h3>
-						<p class="plan-description" data-i18n="pricing.checkupDescription">We build the infrastructure and hand it over to your team.</p>
+						<p class="plan-description" data-i18n="pricing.checkupDescription">We build the core E2E infrastructure, document it, and hand full ownership to your team.</p>
+						<p class="price-anchor" data-i18n="pricing.checkupPrice">Starting at $250 (one-time)</p>
 						<div class="deliverables-label" data-i18n="pricing.deliverables">Deliverables</div>
 						<ul class="deliverables-list">
-							<li><span class="list-check">✓</span><span data-i18n="pricing.checkupItemOne">10 core automated tests</span></li>
-							<li><span class="list-check">✓</span><span data-i18n="pricing.checkupItemTwo">Dockerfile</span></li>
-							<li><span class="list-check">✓</span><span data-i18n="pricing.checkupItemThree">GitHub Actions configuration</span></li>
-							<li><span class="list-check">✓</span><span data-i18n="pricing.checkupItemFour">Full repository ownership</span></li>
-							<li><span class="list-check">✓</span><span data-i18n="pricing.checkupItemFive">Delivered in 5–7 business days</span></li>
+							<li><span class="list-check">✓</span><span data-i18n="pricing.checkupItemOne">10 core user-flow tests (Auth, Onboarding, Core CRUD)</span></li>
+							<li><span class="list-check">✓</span><span data-i18n="pricing.checkupItemTwo">Auth state handling &amp; .env isolation (safe for staging)</span></li>
+							<li><span class="list-check">✓</span><span data-i18n="pricing.checkupItemThree">Dockerfile + GitHub Actions CI workflow with HTML traces on failure</span></li>
+							<li><span class="list-check">✓</span><span data-i18n="pricing.checkupItemFour">Plain-English README + 7-day post-handoff stability support</span></li>
+							<li><span class="list-check">✓</span><span data-i18n="pricing.checkupItemFive">Full repository ownership — delivered in 5–7 business days</span></li>
 						</ul>
-						<p class="price-anchor" data-i18n="pricing.checkupPrice">Starting at $250 (one-time)</p>
 						<a class="button button-secondary transition-colors duration-200 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-500" href="mailto:siddharth.builds.ops@outlook.com?subject=Nano%20CheckUp%20Inquiry%20-%20%5BApp%20URL%5D"><span data-i18n="pricing.askAbout">Ask about this service</span><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4.5 10h11m-4.5-4.5L15.5 10 11 14.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" /></svg></a>
 					</article>
 					<article class="price-card managed-card">
@@ -202,17 +201,19 @@ import Layout from '../layouts/Layout.astro';
 							<span class="plan-mark" aria-hidden="true">N<span>+</span></span>
 						</div>
 						<h3 data-i18n="pricing.guardsTitle">Nano Guards (Fully Managed)</h3>
-						<p class="plan-description" data-i18n="pricing.guardsDescription">We build the infrastructure and maintain it when your UI changes.</p>
+						<p class="plan-description" data-i18n="pricing.guardsDescription">We keep your test suite green and expand coverage as your team ships new features.</p>
 						<p class="price-anchor" data-i18n="pricing.guardsPrice">Custom monthly retainer (scoped after CheckUp)</p>
 						<div class="deliverables-label" data-i18n="pricing.deliverables">Deliverables</div>
 						<ul class="deliverables-list">
-							<li><span class="list-check">✓</span><span data-i18n="pricing.guardsItemOne">Everything in CheckUp</span></li>
-							<li class="managed-deliverable"><span class="list-check">✓</span><span data-i18n="pricing.guardsItemTwo">We fix broken UI selectors within 24 hours of a test failure.</span></li>
+							<li><span class="list-check">✓</span><span data-i18n="pricing.guardsItemOne">Everything in Nano CheckUp</span></li>
+							<li class="managed-deliverable"><span class="list-check">✓</span><span data-i18n="pricing.guardsItemTwo">24-hour test updates &amp; PR fixes when UI changes break a flow</span></li>
+							<li><span class="list-check">✓</span><span data-i18n="pricing.guardsItemThree">Up to 3 new workflow tests added each month for new features</span></li>
+							<li><span class="list-check">✓</span><span data-i18n="pricing.guardsItemFour">Zero-flakiness monitoring &amp; CI speed optimization</span></li>
 						</ul>
 						<a class="button button-primary plan-primary" href="mailto:hello@nanoscripts.io?subject=Nano%20Guards%20Inquiry%20-%20%5BApp%20URL%5D"><span data-i18n="pricing.askAbout">Ask about this service</span><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4.5 10h11m-4.5-4.5L15.5 10 11 14.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" /></svg></a>
 					</article>
 				</div>
-				<p class="pricing-note" data-i18n="pricing.note">No source code access required for the initial audit. Final scope confirmed before billing.</p>
+				<p class="pricing-note" data-i18n="pricing.note">Works with Next.js, React, Vue, or any web frontend. Delivered via clean Pull Requests—no source code access needed for the initial audit.</p>
 			</div>
 		</section>
 
@@ -228,7 +229,7 @@ import Layout from '../layouts/Layout.astro';
 						<span data-i18n="contact.cta">Request a free visual QA audit</span>
 						<svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4.5 10h11m-4.5-4.5L15.5 10 11 14.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" /></svg>
 					</a>
-					<p class="contact-helper"><span data-i18n="contact.helper">No obligation. Delivered in 48 hours. Or email your app URL directly to </span><a class="email-fallback" href="mailto:hello@nanoscripts.io" data-i18n="contact.email">hello@nanoscripts.io</a></p>
+					<p class="contact-helper"><span data-i18n="contact.helper">No obligation. Get a 3-workflow test plan for your live or staging app in 48 hours—or email your URL directly to </span><a class="email-fallback" href="mailto:hello@nanoscripts.io" data-i18n="contact.email">hello@nanoscripts.io</a></p>
 				</div>
 			</div>
 		</section>

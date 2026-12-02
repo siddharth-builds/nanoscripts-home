@@ -310,6 +310,7 @@ p {
 }
 
 .hero-helper {
+	max-width: 520px;
 	color: var(--subtle);
 	font-size: 11px;
 	line-height: 1.55;
