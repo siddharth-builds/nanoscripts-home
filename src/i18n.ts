@@ -9,6 +9,7 @@ type Copy = {
 	'hero.title': string;
 	'hero.description': string;
 	'hero.cta': string;
+	'hero.helper': string;
 	'hero.note': string;
 	'hero.previewLabel': string;
 	'hero.runLabel': string;
@@ -42,17 +43,22 @@ type Copy = {
 	'pricing.checkupItemTwo': string;
 	'pricing.checkupItemThree': string;
 	'pricing.checkupItemFour': string;
+	'pricing.checkupItemFive': string;
+	'pricing.checkupPrice': string;
 	'pricing.askAbout': string;
 	'pricing.managedPlan': string;
 	'pricing.guardsTitle': string;
 	'pricing.guardsDescription': string;
 	'pricing.guardsItemOne': string;
 	'pricing.guardsItemTwo': string;
+	'pricing.guardsPrice': string;
 	'pricing.note': string;
 	'contact.label': string;
 	'contact.title': string;
 	'contact.description': string;
 	'contact.cta': string;
+	'contact.helper': string;
+	'contact.email': string;
 	'footer.note': string;
 	'footer.linksLabel': string;
 };
@@ -68,7 +74,8 @@ export const translations = {
 		'hero.description':
 			'We write Playwright test scripts, containerize the environment with Docker, and integrate the execution into your GitHub Actions. Catch bugs before deployment without doing manual QA.',
 		'hero.cta': 'Request a free visual QA audit',
-		'hero.note': 'No obligation. A clear review of your staging workflows.',
+		'hero.helper': 'No obligation. Delivered in 48 hours. Or email your app URL directly to ',
+		'hero.note': 'A clear 3-workflow test plan for your live or staging app within 48 hours.',
 		'hero.previewLabel': 'example test run / chromium',
 		'hero.runLabel': 'EXAMPLE RUN',
 		'hero.runTitle': 'Sample workflow',
@@ -101,17 +108,22 @@ export const translations = {
 		'pricing.checkupItemTwo': 'Dockerfile',
 		'pricing.checkupItemThree': 'GitHub Actions configuration',
 		'pricing.checkupItemFour': 'Full repository ownership',
+		'pricing.checkupItemFive': 'Delivered in 5–7 business days',
+		'pricing.checkupPrice': 'Starting at $250 (one-time)',
 		'pricing.askAbout': 'Ask about this service',
 		'pricing.managedPlan': '02 / MAINTAINED',
 		'pricing.guardsTitle': 'Nano Guards (Fully Managed)',
 		'pricing.guardsDescription': 'We build the infrastructure and maintain it when your UI changes.',
 		'pricing.guardsItemOne': 'Everything in CheckUp',
 		'pricing.guardsItemTwo': 'We fix broken UI selectors within 24 hours of a test failure.',
-		'pricing.note': 'Pricing depends on the application and the workflows to be covered. Contact us for a scoped estimate.',
+		'pricing.guardsPrice': 'Custom monthly retainer (scoped after CheckUp)',
+		'pricing.note': 'No source code access required for the initial audit. Final scope confirmed before billing.',
 		'contact.label': 'Get in touch',
-		'contact.title': 'Start with a look at your staging environment.',
-		'contact.description': 'Send a link and a short note about your application. We’ll review testable workflows and get back to you.',
+		'contact.title': 'Start with a look at your live or staging app.',
+		'contact.description': "Send your app URL (no source code access needed). We'll inspect your core user flows and send back a 3-workflow Playwright test audit within 48 hours.",
 		'contact.cta': 'Request a free visual QA audit',
+		'contact.helper': 'No obligation. Delivered in 48 hours. Or email your app URL directly to ',
+		'contact.email': 'hello@nanoscripts.io',
 		'footer.note': 'Automated QA infrastructure, set up for your team.',
 		'footer.linksLabel': 'Social and contact links',
 	},
@@ -125,7 +137,8 @@ export const translations = {
 		'hero.description':
 			'Мы пишем тесты на Playwright, упаковываем среду в Docker и подключаем запуск к GitHub Actions. Находите ошибки до релиза без ручного тестирования.',
 		'hero.cta': 'Запросить бесплатный визуальный аудит QA',
-		'hero.note': 'Без обязательств. Разберём проверяемые сценарии в вашей тестовой среде.',
+		'hero.helper': 'Без обязательств. Результат за 48 часов. Или отправьте URL приложения по адресу ',
+		'hero.note': 'Чёткий план проверки 3 сценариев вашего рабочего или тестового приложения за 48 часов.',
 		'hero.previewLabel': 'пример запуска / chromium',
 		'hero.runLabel': 'ПРИМЕР ЗАПУСКА',
 		'hero.runTitle': 'Пример сценария',
@@ -158,17 +171,22 @@ export const translations = {
 		'pricing.checkupItemTwo': 'Dockerfile',
 		'pricing.checkupItemThree': 'Конфигурация GitHub Actions',
 		'pricing.checkupItemFour': 'Полное владение репозиторием',
+		'pricing.checkupItemFive': 'Готово за 5–7 рабочих дней',
+		'pricing.checkupPrice': 'От $250 (разовый платёж)',
 		'pricing.askAbout': 'Узнать об услуге',
 		'pricing.managedPlan': '02 / СОПРОВОЖДЕНИЕ',
 		'pricing.guardsTitle': 'Nano Guards (полное сопровождение)',
 		'pricing.guardsDescription': 'Мы настраиваем инфраструктуру и поддерживаем её при изменениях интерфейса.',
 		'pricing.guardsItemOne': 'Всё, что входит в CheckUp',
 		'pricing.guardsItemTwo': 'Исправляем сломанные UI-селекторы в течение 24 часов после сбоя теста.',
-		'pricing.note': 'Стоимость зависит от приложения и проверяемых сценариев. Свяжитесь с нами, чтобы обсудить объём работ.',
+		'pricing.guardsPrice': 'Ежемесячный ретейнер, объём после CheckUp',
+		'pricing.note': 'Для первичного аудита не нужен доступ к исходному коду. Итоговый объём согласуем до оплаты.',
 		'contact.label': 'Связаться',
-		'contact.title': 'Начнём с проверки вашей тестовой среды.',
-		'contact.description': 'Отправьте ссылку и краткое описание приложения. Мы рассмотрим сценарии для тестирования и ответим вам.',
+		'contact.title': 'Начнём с проверки рабочего или тестового приложения.',
+		'contact.description': 'Отправьте URL приложения (доступ к исходному коду не нужен). Мы проверим основные пользовательские сценарии и пришлём аудит Playwright по 3 сценариям в течение 48 часов.',
 		'contact.cta': 'Запросить бесплатный визуальный аудит QA',
+		'contact.helper': 'Без обязательств. Результат за 48 часов. Или отправьте URL приложения по адресу ',
+		'contact.email': 'hello@nanoscripts.io',
 		'footer.note': 'Настраиваем инфраструктуру автоматизированного тестирования.',
 		'footer.linksLabel': 'Ссылки на соцсети и контакты',
 	},
@@ -182,7 +200,8 @@ export const translations = {
 		'hero.description':
 			'我们编写 Playwright 测试脚本，使用 Docker 容器化测试环境，并将测试接入 GitHub Actions。在部署前发现问题，无需手动 QA。',
 		'hero.cta': '申请免费的视觉 QA 审核',
-		'hero.note': '无需承诺。我们会清晰地检查您在预发布环境中的工作流程。',
+		'hero.helper': '无需承诺。48 小时内交付。也可将应用网址直接发送至 ',
+		'hero.note': '48 小时内为您的线上或预发布应用提供清晰的 3 个流程测试计划。',
 		'hero.previewLabel': '测试示例 / chromium',
 		'hero.runLabel': '运行示例',
 		'hero.runTitle': '示例工作流程',
@@ -215,17 +234,22 @@ export const translations = {
 		'pricing.checkupItemTwo': 'Dockerfile',
 		'pricing.checkupItemThree': 'GitHub Actions 配置',
 		'pricing.checkupItemFour': '完整的代码仓库所有权',
+		'pricing.checkupItemFive': '5–7 个工作日内交付',
+		'pricing.checkupPrice': '起价 $250（一次性）',
 		'pricing.askAbout': '咨询此服务',
 		'pricing.managedPlan': '02 / 持续维护',
 		'pricing.guardsTitle': 'Nano Guards（全程维护）',
 		'pricing.guardsDescription': '我们搭建基础设施，并在界面变更时进行维护。',
 		'pricing.guardsItemOne': '包含 CheckUp 的全部内容',
 		'pricing.guardsItemTwo': '测试失败后，我们会在 24 小时内修复失效的 UI 选择器。',
-		'pricing.note': '价格取决于应用和需要覆盖的工作流程。请联系我们讨论具体范围。',
+		'pricing.guardsPrice': '按月定制服务（CheckUp 后确定范围）',
+		'pricing.note': '初始审核无需访问源代码。最终范围将在收费前确认。',
 		'contact.label': '联系我们',
-		'contact.title': '从检查您的预发布环境开始。',
-		'contact.description': '发送应用链接和简短说明。我们会评估适合测试的工作流程并回复您。',
+		'contact.title': '从了解您的线上或预发布应用开始。',
+		'contact.description': '发送您的应用网址（无需访问源代码）。我们将检查核心用户流程，并在 48 小时内返回包含 3 个流程的 Playwright 测试审计。',
 		'contact.cta': '申请免费的视觉 QA 审核',
+		'contact.helper': '无需承诺。48 小时内交付。也可将应用网址直接发送至 ',
+		'contact.email': 'hello@nanoscripts.io',
 		'footer.note': '为您的团队搭建自动化 QA 基础设施。',
 		'footer.linksLabel': '社交媒体与联系链接',
 	},

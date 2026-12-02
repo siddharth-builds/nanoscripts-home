@@ -309,6 +309,17 @@ p {
 	line-height: 1.55;
 }
 
+.hero-helper {
+	color: var(--subtle);
+	font-size: 11px;
+	line-height: 1.55;
+}
+
+.email-fallback {
+	text-decoration: underline;
+	text-underline-offset: 2px;
+}
+
 .hero-meta {
 	display: flex;
 	align-items: center;
@@ -1068,6 +1079,14 @@ z-index: 2;
 	line-height: 1.5;
 }
 
+.price-anchor {
+	margin: 0 0 16px;
+	color: var(--ink);
+	font-size: 12px;
+	font-weight: 650;
+	line-height: 1.5;
+}
+
 .list-check {
 	display: grid;
 	width: 16px;
@@ -1153,6 +1172,25 @@ z-index: 2;
 
 .contact-button:hover {
 	background: #e8eef8;
+}
+
+.contact-action-group {
+	display: flex;
+	flex: none;
+	flex-direction: column;
+	align-items: flex-start;
+	gap: 12px;
+}
+
+.contact-helper {
+	margin: 0;
+	color: #adbbce;
+	font-size: 11px;
+	line-height: 1.55;
+}
+
+.contact-helper .email-fallback {
+	color: #f8fafc;
 }
 
 .site-footer {
